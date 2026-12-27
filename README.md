@@ -30,7 +30,7 @@ A Virality Check counts toward your plan's analyses. Claude looks for an earlier
 
 The plugin holds three skills, which are text files, and the address of the Blossom connector. It runs no code on your computer and stores nothing.
 
-When Claude calls a Blossom tool, the connector sends the tool's name and its parameters (a search phrase, a niche, a post link) to api.blossai.com under your Blossom account. We log those requests against your account. We do not receive the rest of your conversation.
+When Claude calls a Blossom tool, the connector sends the tool's name and its parameters (a search phrase, a niche, a post link) to api.blossai.com under your Blossom account. We log those requests against your account and keep the log for 180 days. We do not receive the rest of your conversation.
 
 Privacy policy: https://blossai.com/privacy
 

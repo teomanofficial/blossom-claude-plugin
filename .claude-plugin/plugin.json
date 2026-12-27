@@ -7,6 +7,8 @@
   "homepage": "https://blossai.com/docs/mcp",
   "repository": "https://github.com/teomanofficial/blossom-claude-plugin",
   "privacyPolicyUrl": "https://blossai.com/privacy",
+  "termsOfServiceUrl": "https://blossai.com/terms",
+  "supportUrl": "https://blossai.com/docs/mcp",
   "license": "MIT",
   "keywords": ["tiktok", "instagram", "short-form-video", "hooks", "content-research", "social-media"]
 }
