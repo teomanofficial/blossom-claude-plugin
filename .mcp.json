@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "blossom": {
+      "type": "http",
+      "url": "https://api.blossai.com/mcp"
+    }
+  }
+}
