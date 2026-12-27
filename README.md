@@ -14,7 +14,7 @@ Ask in plain words. Claude picks the skill.
 
 Videos, hooks, formats and tactics come back as cards in the chat, each with its source video.
 
-In Claude Code the skills are also commands: `/blossom:niche-research`, `/blossom:plan-a-video` and `/blossom:virality-check`.
+In Claude Code the skills are also commands: `/blossom-ai:niche-research`, `/blossom-ai:plan-a-video` and `/blossom-ai:virality-check`.
 
 If your team makes its content in Blossom, Claude can also read your connected Instagram and TikTok accounts and their post numbers, draft or schedule a post, and work with the production board and the asset library. A draft reaches Instagram or TikTok only through a separate publish step.
 
