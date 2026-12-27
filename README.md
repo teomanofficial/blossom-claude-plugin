@@ -1,4 +1,4 @@
-# Blossom
+# Blossom AI
 
 See which hooks, formats and tactics beat a creator's usual views on TikTok and Instagram, with the videos behind each number.
 
