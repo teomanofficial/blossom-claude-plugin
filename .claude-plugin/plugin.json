@@ -3,7 +3,7 @@
   "displayName": "Blossom",
   "version": "1.0.0",
   "description": "See which hooks, formats and tactics beat a creator's usual views on TikTok and Instagram, with the videos behind each number, and run a Virality Check on any post.",
-  "author": { "name": "Blossom", "url": "https://blossai.com" },
+  "author": { "name": "Blossom AI", "url": "https://blossai.com" },
   "homepage": "https://blossai.com/docs/mcp",
   "repository": "https://github.com/teomanofficial/blossom-claude-plugin",
   "privacyPolicyUrl": "https://blossai.com/privacy",
